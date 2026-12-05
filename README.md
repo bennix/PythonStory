@@ -41,3 +41,11 @@ GitHub Actions 在 main 更新后构建两个页面，并发布 GitHub Pages。V
 ## 素材说明
 
 角色设定、全景与关键画面为 AI 生成视觉开发稿；3D 模型、场景与定制动作由 PINOC 生成。免费库取得走、跑、挥手、点头。首次生成共消耗 24 PINOC 积分，运行本项目不会自动提交任何付费生成任务。字体来自 Google Fonts，无法连接时使用设备宋体。第三方依赖和素材使用应遵循各自条款。
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
