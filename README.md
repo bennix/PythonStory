@@ -42,6 +42,8 @@ GitHub Actions 在 main 更新后构建两个页面，并发布 GitHub Pages。V
 
 角色设定、全景与关键画面为 AI 生成视觉开发稿；3D 模型、场景与定制动作由 PINOC 生成。免费库取得走、跑、挥手、点头。首次生成共消耗 24 PINOC 积分，运行本项目不会自动提交任何付费生成任务。字体来自 Google Fonts，无法连接时使用设备宋体。第三方依赖和素材使用应遵循各自条款。
 
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
+
 ## Official distribution territory and assumption of risk
 
 **Worldwide distribution excluding the European Economic Area (EEA).** The maintainer offers this non-commercial community release outside the EEA. The maintainer distributes this release free of charge, does not display advertisements in it, and does not collect or monetize users’ personal data in connection with its distribution. The EEA comprises the Member States of the European Union, Iceland, Liechtenstein and Norway. The maintainer does not offer official installers, system images, pre-built binaries, binary updates or support to persons located in the EEA. If you are located in the EEA, please do not download these materials from the maintainer’s official distribution channels.
